@@ -50,12 +50,12 @@ body::before{
   display:grid;place-items:center;
   font-size:11px;
 }
-.mark-txt{font-size:12.5px;font-weight:600;letter-spacing:-.2px;color:var(--navy)}
-.mark-txt small{display:block;font-family:'IBM Plex Mono',monospace;font-size:9.5px;font-weight:400;color:var(--steel);letter-spacing:.06em}
+.mark-txt{font-size:14px;font-weight:700;letter-spacing:-.2px;color:var(--navy)}
+.mark-txt small{display:block;font-family:'IBM Plex Mono',monospace;font-size:10.5px;font-weight:400;color:var(--steel);letter-spacing:.06em}
 
 .counter{
   position:fixed;top:28px;right:30px;z-index:20;
-  font-family:'IBM Plex Mono',monospace;font-size:12px;
+  font-family:'IBM Plex Mono',monospace;font-size:14px;
   color:var(--steel);letter-spacing:.08em;
 }
 .counter b{color:var(--navy);font-weight:600}
@@ -74,7 +74,7 @@ body::before{
 .tick.major{height:13px;background:#c3d1e2}
 .tick-label{
   position:absolute;bottom:14px;transform:translateX(-50%);
-  font-family:'IBM Plex Mono',monospace;font-size:9px;color:#9fb2c8;letter-spacing:.05em;
+  font-family:'IBM Plex Mono',monospace;font-size:11px;color:#9fb2c8;letter-spacing:.05em;
 }
 .rail-fill{
   position:absolute;left:0;bottom:0;height:2px;background:var(--flame);
@@ -82,7 +82,7 @@ body::before{
 }
 .hint{
   position:fixed;left:50%;bottom:58px;transform:translateX(-50%);z-index:20;
-  font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:#a9bacd;letter-spacing:.14em;
+  font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:#a9bacd;letter-spacing:.14em;
   transition:opacity .6s;
 }
 .hint.gone{opacity:0}
@@ -99,7 +99,7 @@ body::before{
 
 .eyebrow{
   font-family:'IBM Plex Mono',monospace;
-  font-size:11.5px;letter-spacing:.22em;color:var(--flame);
+  font-size:14px;letter-spacing:.22em;color:var(--flame);
   text-transform:uppercase;margin-bottom:18px;
 }
 .eyebrow.blue{color:var(--steel)}
@@ -112,7 +112,7 @@ h2{
   font-weight:700;letter-spacing:-.04em;line-height:1.12;
 }
 h3{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;letter-spacing:-.03em}
-.lead{font-size:clamp(.98rem,1.9vw,1.22rem);color:var(--steel);font-weight:300;line-height:1.6;letter-spacing:-.01em}
+.lead{font-size:clamp(1.15rem,2vw,1.35rem);color:var(--steel);font-weight:400;line-height:1.6;letter-spacing:-.01em}
 .fl{color:var(--flame)}
 .nv{color:var(--navy)}
 .mono{font-family:'IBM Plex Mono',monospace}
@@ -129,9 +129,9 @@ h3{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;letter-spacing:-.03em}
   background:#fff;border:1px solid var(--line);border-radius:16px;
   padding:22px 20px;box-shadow:0 12px 28px rgba(11,27,51,.05);
 }
-.card .ic{font-size:26px;display:block;margin-bottom:12px}
-.card .kh{font-size:1.12rem;font-weight:600;letter-spacing:-.03em;margin-bottom:5px}
-.card .kd{font-size:.85rem;color:var(--steel);font-weight:300;line-height:1.5}
+.card .ic{font-size:30px;display:block;margin-bottom:12px}
+.card .kh{font-size:1.3rem;font-weight:700;letter-spacing:-.03em;margin-bottom:6px}
+.card .kd{font-size:1.02rem;color:var(--steel);font-weight:400;line-height:1.5}
 .card.flame{border-color:#ffd9bd;background:linear-gradient(180deg,#fff,#fffaf6)}
 .card.ink{background:var(--navy);border-color:var(--navy);color:#fff}
 .card.ink .kd{color:#b8cae0}
@@ -141,7 +141,7 @@ h3{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;letter-spacing:-.03em}
   font-size:clamp(3rem,10vw,7rem);line-height:.92;letter-spacing:-.05em;
 }
 .num-unit{font-size:.3em;font-weight:400;color:var(--steel);margin-left:8px;letter-spacing:0}
-.num-cap{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.18em;color:var(--steel);margin-bottom:10px}
+.num-cap{font-family:'IBM Plex Mono',monospace;font-size:14px;letter-spacing:.16em;color:var(--steel);margin-bottom:10px}
 
 .rule{height:1px;background:var(--line);width:100%}
 .vline{width:1px;background:var(--line)}
@@ -156,56 +156,56 @@ h3{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;letter-spacing:-.03em}
 .chips{display:flex;flex-wrap:wrap;gap:9px}
 .chip{
   border:1px solid var(--line);background:#fff;border-radius:99px;
-  padding:9px 15px;font-size:.92rem;font-weight:500;letter-spacing:-.02em;
+  padding:12px 20px;font-size:1.15rem;font-weight:600;letter-spacing:-.02em;
 }
 .chip.on{border-color:#ffd0ac;background:var(--flame-soft);color:#c05a10}
 
 /* phone mockup */
 .phone{
-  width:236px;flex:0 0 236px;
-  border:9px solid var(--ink);border-radius:34px;
+  width:288px;flex:0 0 288px;
+  border:10px solid var(--ink);border-radius:40px;
   background:#fff;overflow:hidden;
   box-shadow:0 26px 50px rgba(11,27,51,.16);
 }
 .ph-top{
   background:#fff;border-bottom:1px solid var(--line);
-  padding:13px 14px 10px;display:flex;align-items:center;gap:8px;
+  padding:15px 16px 12px;display:flex;align-items:center;gap:9px;
 }
-.ph-logo{width:22px;height:22px;border-radius:8px;background:linear-gradient(135deg,#ff944d,#ff6a00);display:grid;place-items:center;font-size:11px}
-.ph-ti{font-size:12px;font-weight:700;letter-spacing:-.03em}
+.ph-logo{width:26px;height:26px;border-radius:9px;background:linear-gradient(135deg,#ff944d,#ff6a00);display:grid;place-items:center;font-size:13px}
+.ph-ti{font-size:15px;font-weight:700;letter-spacing:-.03em}
 .ph-ti span{color:var(--flame)}
-.ph-body{padding:12px;background:#f6f7f9;min-height:250px}
-.ph-card{background:#fff;border-radius:14px;padding:12px;margin-bottom:9px;border:1px solid #edf1f6}
-.ph-lb{font-size:9px;color:var(--flame);font-weight:700;letter-spacing:.04em;margin-bottom:5px}
-.ph-h{font-size:13px;font-weight:700;letter-spacing:-.03em;margin-bottom:7px}
-.ph-t{font-size:10px;color:#7d8ea3;line-height:1.5}
-.ph-chip{display:inline-block;font-size:9px;border:1px solid #ffe1c9;background:#fffaf6;color:#6a7688;border-radius:99px;padding:4px 8px;margin:3px 3px 0 0}
-.ph-bar{height:6px;border-radius:99px;background:#eceff3;overflow:hidden;margin-top:7px}
+.ph-body{padding:14px;background:#f6f7f9;min-height:300px}
+.ph-card{background:#fff;border-radius:16px;padding:14px;margin-bottom:11px;border:1px solid #edf1f6}
+.ph-lb{font-size:11px;color:var(--flame);font-weight:700;letter-spacing:.04em;margin-bottom:6px}
+.ph-h{font-size:16px;font-weight:700;letter-spacing:-.03em;margin-bottom:8px}
+.ph-t{font-size:12px;color:#7d8ea3;line-height:1.5}
+.ph-chip{display:inline-block;font-size:11px;border:1px solid #ffe1c9;background:#fffaf6;color:#6a7688;border-radius:99px;padding:5px 10px;margin:3px 3px 0 0}
+.ph-bar{height:7px;border-radius:99px;background:#eceff3;overflow:hidden;margin-top:9px}
 .ph-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff9b55,#ff6a00);transition:width 1.1s var(--ease) .25s}
 .show .ph-bar i{width:var(--w)}
-.ph-btn{background:linear-gradient(135deg,#ff8b3d,#ff6a00);color:#fff;border-radius:11px;padding:10px;text-align:center;font-size:11px;font-weight:700}
+.ph-btn{background:linear-gradient(135deg,#ff8b3d,#ff6a00);color:#fff;border-radius:13px;padding:13px;text-align:center;font-size:14px;font-weight:700}
 .ph-nav{display:flex;border-top:1px solid var(--line);background:#fff}
-.ph-nav div{flex:1;text-align:center;padding:9px 0;font-size:9px;color:#9aa8b8}
+.ph-nav div{flex:1;text-align:center;padding:11px 0;font-size:11px;color:#9aa8b8}
 .ph-nav div.on{color:var(--flame);font-weight:700}
 
-.split{display:flex;gap:44px;align-items:center;justify-content:center}
-.callouts{flex:1;max-width:460px;display:flex;flex-direction:column;gap:16px}
+.split{display:flex;gap:36px;align-items:center;justify-content:center}
+.callouts{flex:1;max-width:520px;display:flex;flex-direction:column;gap:18px}
 .callout{display:flex;gap:14px;align-items:flex-start}
 .callout .cn{
-  font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--flame);
-  border:1px solid #ffd9bd;border-radius:7px;padding:3px 7px;flex:0 0 auto;margin-top:2px;
+  font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--flame);
+  border:1px solid #ffd9bd;border-radius:8px;padding:4px 9px;flex:0 0 auto;margin-top:3px;
 }
-.callout .ct{font-size:1.02rem;font-weight:600;letter-spacing:-.03em;margin-bottom:3px}
-.callout .cd{font-size:.86rem;color:var(--steel);font-weight:300;line-height:1.55}
+.callout .ct{font-size:1.22rem;font-weight:700;letter-spacing:-.03em;margin-bottom:4px}
+.callout .cd{font-size:1.02rem;color:var(--steel);font-weight:400;line-height:1.55}
 
 /* timetable slots */
 .slots{display:grid;grid-template-columns:repeat(5,1fr);gap:11px}
 .slot{
   border:1px solid var(--line);border-radius:14px;background:#fff;padding:16px 12px;text-align:center;
 }
-.slot .st{font-family:'IBM Plex Mono',monospace;font-size:1.25rem;font-weight:600;letter-spacing:-.03em}
-.slot .sc{font-size:.74rem;color:var(--steel);margin-top:6px;font-family:'IBM Plex Mono',monospace}
-.slot .sg{font-size:.72rem;font-weight:600;margin-top:9px;letter-spacing:.02em}
+.slot .st{font-family:'IBM Plex Mono',monospace;font-size:1.5rem;font-weight:700;letter-spacing:-.03em}
+.slot .sc{font-size:.95rem;color:var(--steel);margin-top:7px;font-family:'IBM Plex Mono',monospace}
+.slot .sg{font-size:.95rem;font-weight:700;margin-top:10px;letter-spacing:.02em}
 .slot.pick{border-color:var(--flame);background:var(--flame-soft);box-shadow:0 10px 24px rgba(255,122,33,.14)}
 .good{color:var(--good)}.warn{color:var(--warn)}.bad{color:var(--bad)}
 
@@ -215,15 +215,15 @@ h3{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;letter-spacing:-.03em}
 .show .crowd b{height:var(--h)}
 .crowd b.hot{background:var(--flame)}
 .axis{display:flex;gap:6px;justify-content:center;margin-top:9px}
-.axis span{width:34px;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:#9fb2c8}
+.axis span{width:34px;text-align:center;font-family:'IBM Plex Mono',monospace;font-size:12px;color:#9fb2c8}
 
 /* calendar */
-.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;max-width:290px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;max-width:360px}
 .cal div{
-  border:1px solid var(--line-2);border-radius:8px;padding:7px 0;text-align:center;
-  font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7f92a8;background:#fff;
+  border:1px solid var(--line-2);border-radius:9px;padding:10px 0;text-align:center;
+  font-family:'IBM Plex Mono',monospace;font-size:14px;color:#7f92a8;background:#fff;
 }
-.cal div.hd{border:0;background:transparent;color:#b3c1d1;font-size:9px;letter-spacing:.06em}
+.cal div.hd{border:0;background:transparent;color:#b3c1d1;font-size:12px;letter-spacing:.06em}
 .cal div.sel{background:var(--flame);border-color:var(--flame);color:#fff;font-weight:600}
 .cal div.has{color:var(--navy);font-weight:600}
 
@@ -281,7 +281,7 @@ h3{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;letter-spacing:-.03em}
     <div class="eyebrow step a-down">AI 경진대회 본선 · 서구청</div>
     <h1 class="step a-blur">서구밥상</h1>
     <h2 class="step a-up mt22" style="font-weight:300;color:var(--steel)">점심시간을 <span class="nv" style="font-weight:700">나눕니다</span></h2>
-    <div class="lead step a-up mt22 mono" style="font-size:.86rem;letter-spacing:.12em">구내식당 입장 시각 예약 서비스</div>
+    <div class="lead step a-up mt22 mono" style="font-size:1.0rem;letter-spacing:.12em">구내식당 입장 시각 예약 서비스</div>
   </div>
 </section>
 
@@ -327,14 +327,14 @@ h3{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;letter-spacing:-.03em}
         <b style="--h:16px"></b><b style="--h:22px"></b><b class="hot" style="--h:112px"></b><b style="--h:26px"></b><b style="--h:14px"></b>
       </div>
       <div class="axis"><span>11:30</span><span>11:45</span><span>12:00</span><span>12:15</span><span>12:30</span></div>
-      <div class="lead mt8 mono" style="font-size:.78rem;letter-spacing:.1em">BEFORE</div>
+      <div class="lead mt8 mono" style="font-size:.95rem;letter-spacing:.1em">BEFORE</div>
     </div>
     <div class="mt34 step a-zoom">
       <div class="crowd">
         <b style="--h:82px"></b><b style="--h:76px"></b><b style="--h:70px"></b><b style="--h:56px"></b><b style="--h:46px"></b>
       </div>
       <div class="axis"><span>11:30</span><span>11:45</span><span>12:00</span><span>12:15</span><span>12:30</span></div>
-      <div class="lead mt8 mono fl" style="font-size:.78rem;letter-spacing:.1em">AFTER</div>
+      <div class="lead mt8 mono fl" style="font-size:.95rem;letter-spacing:.1em">AFTER</div>
     </div>
   </div>
 </section>
@@ -359,11 +359,11 @@ h3{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;letter-spacing:-.03em}
     <div class="eyebrow step a-left">이용 흐름</div>
     <h2 class="step a-up">다섯 번이면 끝납니다.</h2>
     <div class="grid g5 mt48">
-      <div class="card step a-up"><div class="mono fl" style="font-size:11px;letter-spacing:.1em">STEP 01</div><div class="kh mt8">등록</div><div class="kd">최초 1회</div></div>
-      <div class="card step a-up"><div class="mono fl" style="font-size:11px;letter-spacing:.1em">STEP 02</div><div class="kh mt8">메뉴 확인</div><div class="kd">오늘 뭐 나오지</div></div>
-      <div class="card step a-up"><div class="mono fl" style="font-size:11px;letter-spacing:.1em">STEP 03</div><div class="kh mt8">시각 선택</div><div class="kd">한가한 때로</div></div>
-      <div class="card step a-up"><div class="mono fl" style="font-size:11px;letter-spacing:.1em">STEP 04</div><div class="kh mt8">QR 발급</div><div class="kd">자동 생성</div></div>
-      <div class="card step a-up ink"><div class="mono" style="font-size:11px;letter-spacing:.1em;color:#ffb27a">STEP 05</div><div class="kh mt8">입장</div><div class="kd">줄 없이</div></div>
+      <div class="card step a-up"><div class="mono fl" style="font-size:13px;letter-spacing:.1em">STEP 01</div><div class="kh mt8">등록</div><div class="kd">최초 1회</div></div>
+      <div class="card step a-up"><div class="mono fl" style="font-size:13px;letter-spacing:.1em">STEP 02</div><div class="kh mt8">메뉴 확인</div><div class="kd">오늘 뭐 나오지</div></div>
+      <div class="card step a-up"><div class="mono fl" style="font-size:13px;letter-spacing:.1em">STEP 03</div><div class="kh mt8">시각 선택</div><div class="kd">한가한 때로</div></div>
+      <div class="card step a-up"><div class="mono fl" style="font-size:13px;letter-spacing:.1em">STEP 04</div><div class="kh mt8">QR 발급</div><div class="kd">자동 생성</div></div>
+      <div class="card step a-up ink"><div class="mono" style="font-size:13px;letter-spacing:.1em;color:#ffb27a">STEP 05</div><div class="kh mt8">입장</div><div class="kd">줄 없이</div></div>
     </div>
     <div class="rule step a-drawx mt34"></div>
     <div class="lead step a-up mt14">총 소요 시간 <span class="fl mono">30초</span> · 예약 마감은 매일 오전 10:30</div>
@@ -406,7 +406,7 @@ h3{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;letter-spacing:-.03em}
         <div class="ph-nav"><div class="on">홈</div><div>예약</div><div>내 예약</div><div>더보기</div></div>
       </div>
       <div class="callouts">
-        <h2 class="step a-up">첫 화면에서 끝나는 판단.</h2>
+        <h2 class="step a-up" style="white-space:nowrap">첫 화면에서 끝나는 판단.</h2>
         <div class="callout step a-right"><div class="cn">01</div><div><div class="ct">오늘 뭐가 나오는지</div><div class="cd">메뉴를 확인하러 다른 화면으로 갈 필요가 없습니다.</div></div></div>
         <div class="callout step a-right"><div class="cn">02</div><div><div class="ct">지금 얼마나 찼는지</div><div class="cd">실시간 예약률을 보고 갈 시간을 정합니다.</div></div></div>
         <div class="callout step a-right"><div class="cn">03</div><div><div class="ct">바로 예약</div><div class="cd">스크롤 없이 버튼 하나로 다음 단계입니다.</div></div></div>
@@ -437,7 +437,7 @@ h3{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;letter-spacing:-.03em}
     <h2 class="step a-up">지금 몇 명이 신청했는지 보입니다.</h2>
     <div class="mt48 step a-up">
       <div class="split" style="justify-content:space-between;align-items:flex-end;max-width:none">
-        <div class="mono nv" style="font-size:1.05rem;letter-spacing:.02em">168 / 300명</div>
+        <div class="mono nv" style="font-size:1.3rem;letter-spacing:.02em">168 / 300명</div>
         <div class="mono fl" style="font-size:2.6rem;font-weight:600;letter-spacing:-.04em"><span class="cnt" data-target="56">0</span>%</div>
       </div>
       <div class="bar flame mt14" style="--w:56%"><i></i></div>
@@ -452,9 +452,9 @@ h3{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;letter-spacing:-.03em}
     <div class="eyebrow step a-left">직원 화면 04 · 공지</div>
     <h2 class="step a-up">운영 안내도 같은 화면에서.</h2>
     <div class="grid g3 mt48">
-      <div class="card step a-flip"><div class="mono fl" style="font-size:10px;letter-spacing:.14em">공지</div><div class="kh mt8">시범 운영 안내</div><div class="kd">예약 시간 분산에 협조 부탁드립니다.</div></div>
-      <div class="card step a-flip"><div class="mono fl" style="font-size:10px;letter-spacing:.14em">업데이트</div><div class="kh mt8">QR 체크인 개시</div><div class="kd">7월 27일부터 QR 입장이 적용됩니다.</div></div>
-      <div class="card step a-flip"><div class="mono fl" style="font-size:10px;letter-spacing:.14em">점검</div><div class="kh mt8">휴무일 안내</div><div class="kd">기관 행사일에는 운영하지 않습니다.</div></div>
+      <div class="card step a-flip"><div class="mono fl" style="font-size:12.5px;letter-spacing:.14em">공지</div><div class="kh mt8">시범 운영 안내</div><div class="kd">예약 시간 분산에 협조 부탁드립니다.</div></div>
+      <div class="card step a-flip"><div class="mono fl" style="font-size:12.5px;letter-spacing:.14em">업데이트</div><div class="kh mt8">QR 체크인 개시</div><div class="kd">7월 27일부터 QR 입장이 적용됩니다.</div></div>
+      <div class="card step a-flip"><div class="mono fl" style="font-size:12.5px;letter-spacing:.14em">점검</div><div class="kh mt8">휴무일 안내</div><div class="kd">기관 행사일에는 운영하지 않습니다.</div></div>
     </div>
   </div>
 </section>
@@ -569,9 +569,9 @@ h3{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;letter-spacing:-.03em}
     <div class="eyebrow step a-down">운영 원칙</div>
     <h2 class="step a-blur">예약하고 오지 않으면,<br>내일은 예약할 수 없습니다.</h2>
     <div class="grid g3 mt48">
-      <div class="card step a-up"><div class="mono" style="font-size:10px;letter-spacing:.14em;color:var(--steel)">D-DAY</div><div class="kh mt8">미입장 확인</div><div class="kd">관리자가 노쇼로 기록</div></div>
-      <div class="card step a-up"><div class="mono" style="font-size:10px;letter-spacing:.14em;color:var(--steel)">D+1</div><div class="kh mt8 bad">예약 제한</div><div class="kd">다음 날 하루 예약 불가</div></div>
-      <div class="card step a-up"><div class="mono" style="font-size:10px;letter-spacing:.14em;color:var(--steel)">D+2</div><div class="kh mt8">자동 해제</div><div class="kd">별도 신청 없이 복구</div></div>
+      <div class="card step a-up"><div class="mono" style="font-size:12.5px;letter-spacing:.14em;color:var(--steel)">D-DAY</div><div class="kh mt8">미입장 확인</div><div class="kd">관리자가 노쇼로 기록</div></div>
+      <div class="card step a-up"><div class="mono" style="font-size:12.5px;letter-spacing:.14em;color:var(--steel)">D+1</div><div class="kh mt8 bad">예약 제한</div><div class="kd">다음 날 하루 예약 불가</div></div>
+      <div class="card step a-up"><div class="mono" style="font-size:12.5px;letter-spacing:.14em;color:var(--steel)">D+2</div><div class="kh mt8">자동 해제</div><div class="kd">별도 신청 없이 복구</div></div>
     </div>
     <div class="lead step a-up mt22">벌칙이 아니라 <span class="nv">약속을 지키게 하는 최소 장치</span>입니다.</div>
   </div>
@@ -657,7 +657,7 @@ h3{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;letter-spacing:-.03em}
       <div class="card step a-up"><div class="num-cap">잔반·과조리</div><div class="num nv" style="font-size:3.4rem"><span class="cnt" data-target="30">0</span><span class="num-unit">% ↓</span></div></div>
       <div class="card step a-up"><div class="num-cap">식수 예측</div><div class="num fl" style="font-size:3.4rem"><span class="cnt" data-target="1">0</span><span class="num-unit">일 전</span></div></div>
     </div>
-    <div class="lead step a-up mt22 mono" style="font-size:.78rem;letter-spacing:.06em;color:#9fb2c8">※ 시범 운영 목표치</div>
+    <div class="lead step a-up mt22 mono" style="font-size:.95rem;letter-spacing:.06em;color:#9fb2c8">※ 시범 운영 목표치</div>
   </div>
 </section>
 
@@ -668,7 +668,7 @@ h3{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:600;letter-spacing:-.03em}
     <h2 class="step a-up" style="font-weight:300;color:var(--steel)">구내식당이 있는 곳이면<br><span class="nv" style="font-weight:700">어디든 그대로.</span></h2>
     <div class="rule step a-drawx mt34" style="max-width:300px;margin-left:auto;margin-right:auto"></div>
     <h1 class="step a-blur mt34" style="font-size:clamp(2rem,5.5vw,3.8rem)">서구밥상</h1>
-    <div class="lead step a-up mt14 mono" style="font-size:.82rem;letter-spacing:.14em">점심시간을 나눕니다</div>
+    <div class="lead step a-up mt14 mono" style="font-size:1.0rem;letter-spacing:.14em">점심시간을 나눕니다</div>
   </div>
 </section>
 
